@@ -106,6 +106,7 @@ figure.update_layout(
     yaxis_title="Base 100",
 )
 
+
 app.layout = html.Div(
     [
         html.H1("MarketPulse"),
@@ -114,7 +115,6 @@ app.layout = html.Div(
         dcc.Graph(figure=figure),
     ]
 )
-
 
 if __name__ == "__main__":
     app.run(debug=False)
