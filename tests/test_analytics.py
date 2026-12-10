@@ -18,9 +18,7 @@ def test_align_series_keeps_only_common_dates():
         {"date": "2026-01-03", "close": 210},
     ]
 
-    aligned_instrument, aligned_benchmark = align_series(
-        instrument, benchmark
-    )
+    aligned_instrument, aligned_benchmark = align_series(instrument, benchmark)
 
     assert len(aligned_instrument) == 1
     assert aligned_instrument[0]["date"] == "2026-01-02"
@@ -34,9 +32,7 @@ def test_calculate_period_return_known_value():
 
 
 def test_calculate_base_100_with_one_observation():
-    prices = [
-        {"date": "2026-01-01", "ticker": "AAPL", "close": 150}
-    ]
+    prices = [{"date": "2026-01-01", "ticker": "AAPL", "close": 150}]
 
     result = calculate_base_100(prices)
 
