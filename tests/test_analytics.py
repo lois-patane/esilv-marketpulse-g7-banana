@@ -53,3 +53,8 @@ def test_calculate_base_100_with_empty_input():
 def test_calculate_average_close():
     prices = [{"close": 100}, {"close": 120}]
     assert calculate_average_close(prices) == pytest.approx(110.0)
+
+
+def test_calculate_average_close_with_empty_input():
+    with pytest.raises(ValueError):
+        calculate_average_close([])
