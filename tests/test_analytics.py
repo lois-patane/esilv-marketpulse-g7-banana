@@ -2,6 +2,7 @@ import pytest
 
 from analytics import (
     align_series,
+    calculate_average_close,
     calculate_base_100,
     calculate_period_return,
     calculate_relative_performance,
@@ -33,6 +34,7 @@ def test_calculate_period_return_known_value():
 
 def test_calculate_base_100_with_one_observation():
     prices = [{"date": "2026-01-01", "ticker": "AAPL", "close": 150}]
+    result = calculate_base_100(prices)
 
     result = calculate_base_100(prices)
 
@@ -46,3 +48,8 @@ def test_calculate_relative_performance():
 def test_calculate_base_100_with_empty_input():
     with pytest.raises(IndexError):
         calculate_base_100([])
+
+
+def test_calculate_average_close():
+    prices = [{"close": 100}, {"close": 120}]
+    assert calculate_average_close(prices) == pytest.approx(110.0)
