@@ -44,6 +44,9 @@ def calculate_relative_performance(
 ):
     return instrument_return - benchmark_return
 
-
 def calculate_average_close(prices):
+    if not prices:
+        raise ValueError("La liste des prix ne peut pas être vide.")
     return sum(row["close"] for row in prices) / len(prices)
+
+    
