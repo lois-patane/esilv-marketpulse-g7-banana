@@ -28,12 +28,16 @@ def test_align_series_keeps_only_common_dates():
 
 def test_calculate_period_return_known_value():
     prices = [{"close": 100}, {"close": 110}]
+
     assert calculate_period_return(prices) == pytest.approx(10.0)
 
 
 def test_calculate_base_100_with_one_observation():
     prices = [{"date": "2026-01-01", "ticker": "AAPL", "close": 150}]
     result = calculate_base_100(prices)
+
+    result = calculate_base_100(prices)
+
     assert result[0]["value"] == pytest.approx(100.0)
 
 
