@@ -121,7 +121,7 @@ def display_market_summary(asset, prices, period_return, show_currency=True):
     if show_currency:
         currency = " " + asset["currency"]
 
-    print(f"{asset['ticker']} - {asset['name']}")
+    print(f"{asset['name']} - {asset['ticker']}")
     print(f"Observations : {len(prices)}")
     print(f"First date   : {get_first_date(prices)}")
     print(f"Last date    : {get_last_date(prices)}")
