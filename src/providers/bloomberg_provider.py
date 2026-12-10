@@ -35,7 +35,7 @@ def normalize_bloomberg_history(raw_data, canonical_ticker):
                 "open": float(observation["open_value"]),
                 "high": float(observation["high_value"]),
                 "low": float(observation["low_value"]),
-                "close": float(observation["close_value"]) + 1,
+                "close": float(observation["close_value"]),
                 "volume": int(observation["volume_value"]),
             }
         )
