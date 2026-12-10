@@ -1,5 +1,4 @@
 import json
-import os
 from pathlib import Path
 
 ACCESS_MODE = "APPROVED_SAMPLE"
